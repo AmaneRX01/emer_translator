@@ -1,0 +1,30 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.pytest-tmp/
+.ruff_cache/
+
+# Local secrets
+.env
+.env.*
+
+# Runtime data: project stores and generated harness workspaces
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+/config/translation-terms.yaml
+/config/translation-terms.lock
+/config/translation-terms-location.json
+/config/translation-terms-location.lock
+harnesses/*/
+
+# UI build, and the running review server's record (serve.py)
+/ui/server/.run/
+ui/web/node_modules/
+ui/web/dist/
+projects/
+
+# Generated translation exports
+/output/
+/final.json
